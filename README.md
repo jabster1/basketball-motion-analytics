@@ -37,10 +37,10 @@ Video → Object Detection → Multi-Object Tracking
 python3 -m venv .venv
 source .venv/bin/activate
 pip install ultralytics opencv-python
-python track.py
+python track_jared.py
 ```
 
-Place an authorized local video in `data/clip.mp4` before running the tracker.
+Place an authorized local video in `data/jared_cropped_full.mov` before running the tracker.
 
 ## Project Status
 
