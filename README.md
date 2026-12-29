@@ -6,7 +6,7 @@ A computer vision project exploring basketball player movement, transition offen
 
 The goal is to transform basketball footage into measurable insights useful for coaching, scouting, and sports analytics using object detection, multi-object tracking, and court calibration.
 
-The initial case study focuses on a Jared McCain transition play against the San Antonio Spurs.
+The initial case study focuses on Jared McCain's fourth-quarter three-pointers against the Houston Rockets on December 27, 2026.
 
 ## Technical Stack
 
@@ -40,7 +40,7 @@ pip install ultralytics opencv-python
 python track_jared.py
 ```
 
-Place an authorized local video in `data/jared_cropped_full.mov` before running the tracker.
+Place an authorized local video in `data/jared_play01.mov` before running the tracker.
 
 ## Project Status
 
@@ -48,6 +48,6 @@ Early prototype. The initial detection and tracking pipeline is in place. Court 
 
 ## Footage
 
-[Reference play — NBA on X](https://x.com/NBA/status/2137324121767727231)
+[Reference plays — NBA on X](https://x.com/NBA/status/2137324121767727231)
 
 Third-party footage is not included in this repository. Users must obtain appropriate permission for any footage they process or publish.
