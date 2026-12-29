@@ -48,6 +48,6 @@ Early prototype. The initial detection and tracking pipeline is in place. Court 
 
 ## Footage
 
-[Reference play — NBA on X](https://twitter.com/NBA/status/2056548724118085838)
+[Reference play — NBA on X](https://x.com/NBA/status/2137324121767727231)
 
 Third-party footage is not included in this repository. Users must obtain appropriate permission for any footage they process or publish.
