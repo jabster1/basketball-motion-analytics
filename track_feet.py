@@ -60,7 +60,7 @@ while True:
 
         point = np.float32([[[x, y]]])
         court = cv2.perspectiveTransform(point, to_court @ back)[0][0]
-        path.append([number, float(court[0]), float(court[1])])
+        path.append([number, float(court[0]), float(court[1]), x, y])
         #label = f'{court[0]:.0f} ft, {court[1]:.0f} ft'
         to_hoop = np.hypot(court[0] - 5.25, court[1] - 8)
         label = f'{to_hoop:.0f} ft'
@@ -76,7 +76,7 @@ print('saved', number, 'frames')
 
 with open(f'data/jared_play{play}_feet.csv', 'w', newline='') as file:
     writer = csv.writer(file)
-    writer.writerow(['frame', 'x_feet', 'y_feet'])
+    writer.writerow(['frame', 'x_feet', 'y_feet', 'x_pixel', 'y_pixel'])
     writer.writerows(path)
 
 print('start', path[0])
