@@ -63,9 +63,7 @@ Put your own video in `data/` and set its name at the top of each script.
 
 ## Still to add
 
-- Play 2 support in `track_feet.py` (the lane is off screen when the clip starts)
 - Stopping the distance count at takeoff in `speed.py`
-- The scripts that make the animated map and join the final video
 - Defender separation
 
 ## Footage
