@@ -1,3 +1,5 @@
+"""Test: convert one position from pixels to feet.
+Checks that the lane corners give a sensible spot on the court."""
 import cv2
 import numpy as np
 

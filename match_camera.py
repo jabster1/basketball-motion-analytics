@@ -1,3 +1,5 @@
+"""Test: measure how the camera moved between two frames.
+Checks the automatic result against corners clicked by hand. Change cv2 im read lines to correct images gen by save frame script"""
 import cv2
 import numpy as np
 

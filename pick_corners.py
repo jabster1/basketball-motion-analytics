@@ -1,6 +1,9 @@
+"""Step 4: Click the 4 corners of the painted lane.
+Prints their pixel positions, which we use to turn pixels into feet. Start at the top left and go clockwise."""
 import cv2
 
-image = cv2.imread('data/play01_frame300.png')
+#image = cv2.imread('data/play01_frame300.png')
+image = cv2.imread('data/play03_frame0.png')
 
 def on_click(event, x, y, flags, param):
     if event == cv2.EVENT_LBUTTONDOWN:
