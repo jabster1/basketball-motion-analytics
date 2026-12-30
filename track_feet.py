@@ -5,12 +5,18 @@ import cv2
 import csv
 import numpy as np
 
+play = '01'
+jared_ids = ['9']
+last_frame = 314
+pixels = np.float32([[356, 260], [733, 290], [647, 392], [223, 356]])
+
+"""
 play = '03'
-#play 01: jared_ids = ['9'], last_frame = 314
 jared_ids = ['3']
 last_frame = 181
 pixels = np.float32([[375, 280], [709, 304], [634, 392], [256, 362]])
-#pixels = np.float32([[356, 260], [733, 290], [647, 392], [223, 356]]) #for play01 frame images
+"""
+
 feet = np.float32([[0, 0], [19, 0], [19, 16], [0, 16]])
 to_court, _ = cv2.findHomography(pixels, feet)
 

@@ -4,7 +4,7 @@ import cv2
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
-play = '03'
+play = '01'
 video = cv2.VideoCapture(f'data/jared_play{play}.mov')
 fps = video.get(cv2.CAP_PROP_FPS)
 data = np.loadtxt(f'data/jared_play{play}_feet.csv', delimiter=',', skiprows=1)

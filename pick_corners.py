@@ -3,7 +3,9 @@ Prints their pixel positions, which we use to turn pixels into feet. Start at th
 import cv2
 
 #image = cv2.imread('data/play01_frame300.png')
-image = cv2.imread('data/play03_frame0.png')
+#image = cv2.imread('data/play03_frame0.png')
+image = cv2.imread('data/play02_frame150.png')
+
 
 def on_click(event, x, y, flags, param):
     if event == cv2.EVENT_LBUTTONDOWN:

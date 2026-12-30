@@ -5,7 +5,7 @@ from ultralytics import YOLO
 from pathlib import Path
 import csv
 
-clip = Path('data/jared_play03.mov')
+clip = Path('data/jared_play02.mov')
 if not clip.is_file():
     raise SystemExit(f'Add authorized footage to {clip}')
 
